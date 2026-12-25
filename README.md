@@ -27,7 +27,8 @@ I made this project to learn how Discord bots work, how to use APIs, and how to 
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/Discord-Meme-Bot.git
+git clone https://github.com/PyaaZz/Discord-Meme-Bot-.git
+cd Discord-Meme-Bot-
 ```
 
 Install the required packages:
